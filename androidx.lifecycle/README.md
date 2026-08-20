@@ -50,10 +50,16 @@ git checkout 7ad6b8bbf8fa3d5a3c97feca6c52a1a2bf98a622
 
 ## 2. Apply Patch
 
-Download [ov-androidx.lifecycle-2.8.0.patch](ov-androidx.lifecycle-2.8.0.patch) and apply it:
+Download [ov-androidx.lifecycle-2.8.0.patch](ov-androidx.lifecycle-2.8.0.patch) and apply it (the filename uses lifecycle **2.8.0**, not 1.8.0):
 
 ```bash
 git apply ov-androidx.lifecycle-2.8.0.patch
+```
+
+Or run the helper script from this directory:
+
+```bash
+sh apply_patch.sh
 ```
 
 ## 3. Configure Maven Repository

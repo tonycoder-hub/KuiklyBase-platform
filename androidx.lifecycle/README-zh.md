@@ -50,10 +50,16 @@ git checkout 7ad6b8bbf8fa3d5a3c97feca6c52a1a2bf98a622
 
 ## 2. 应用补丁
 
-下载 [ov-androidx.lifecycle-2.8.0.patch](ov-androidx.lifecycle-2.8.0.patch) 并应用：
+下载 [ov-androidx.lifecycle-2.8.0.patch](ov-androidx.lifecycle-2.8.0.patch) 并应用（文件名对应 lifecycle **2.8.0**，不是 1.8.0）：
 
 ```bash
 git apply ov-androidx.lifecycle-2.8.0.patch
+```
+
+或在本目录执行辅助脚本：
+
+```bash
+sh apply_patch.sh
 ```
 
 ## 3. 配置 Maven 仓库
